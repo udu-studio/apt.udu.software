@@ -1,0 +1,7 @@
+Origin: UDU Studio
+Label: UDU Studio Official Repository
+Archive: stable
+Suite: stable
+Codename: stable
+Architecture: amd64
+Component: main
