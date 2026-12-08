@@ -4,6 +4,24 @@ Section: utils
 Installed-Size: 26
 Maintainer: UDU Software <hello.udustudio@gmail.com>
 Architecture: all
+Version: 0.1.3
+Depends: gnome-shell (>= 48)
+Filename: pool/main/k/keyness/keyness_0.1.3_all.deb
+Size: 4092
+MD5sum: a9c234db9145088cacaf7a240247ca07
+SHA1: cbead6452b1cb9a4b389ecf94604fae83d455b4b
+SHA256: 3896ff1289183dc6bf033185236d682f3eb66520df708be81c42a30327c454c4
+SHA512: ac81a20b7a740f5142658c5e02dd849fe2ce4c83f0331ac547cf3469cf93b386f77eddecee8a295e9fe93d662a740910918613fb611c78e1537f91100b7bf7ff
+Description: GNOME keyboard lock-state notifications
+ Keyness displays visual notifications when Caps Lock or Num Lock changes
+ state in GNOME Shell.
+
+Package: keyness
+Priority: optional
+Section: utils
+Installed-Size: 26
+Maintainer: UDU Software <hello.udustudio@gmail.com>
+Architecture: all
 Version: 0.1.1
 Depends: gnome-shell (>= 50)
 Filename: pool/main/k/keyness/keyness_0.1.1_all.deb
